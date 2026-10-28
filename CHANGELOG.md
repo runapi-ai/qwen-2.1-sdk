@@ -1,5 +1,12 @@
 # Changelog
 
+## [js/v0.1.1](https://github.com/runapi-ai/qwen-2.1-sdk/releases/tag/js%2Fv0.1.1) - 2026-10-28
+
+### Changed
+- Update development test tooling to Vitest 3 with Vite 6.
+- Update development test tooling to Vitest 4.1.11 with Vite 6.4.4.
+
+
 ## [js/v0.1.0](https://github.com/runapi-ai/qwen-2.1-sdk/releases/tag/js%2Fv0.1.0), [ruby/v0.1.0](https://github.com/runapi-ai/qwen-2.1-sdk/releases/tag/ruby%2Fv0.1.0), [go/v0.1.0](https://github.com/runapi-ai/qwen-2.1-sdk/releases/tag/go%2Fv0.1.0), [python/v0.1.0](https://github.com/runapi-ai/qwen-2.1-sdk/releases/tag/python%2Fv0.1.0) - 2026-10-22
 
 ### Added
@@ -10,4 +17,3 @@
 ### Added
 - Add text-to-image and image editing with Qwen 2.1, including transparent backgrounds and mask-based local edits; the content safety toggle is available on text-to-image only.
 - Add seed(long) overloads for text-to-image and edit-image requests while retaining seed(int) compatibility.
-
