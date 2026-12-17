@@ -27,8 +27,6 @@ export interface TextToImageParams {
   output_format?: OutputFormat;
   /** Expand the prompt before generation. */
   enable_prompt_expansion?: boolean;
-  /** Toggle content safety filtering. */
-  enable_safety_checker?: boolean;
   /** Webhook URL for async completion notifications. */
   callback_url?: string;
 }

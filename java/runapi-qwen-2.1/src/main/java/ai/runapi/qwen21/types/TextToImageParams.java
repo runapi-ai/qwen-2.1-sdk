@@ -13,7 +13,6 @@ public final class TextToImageParams {
   private final String background;
   private final String outputFormat;
   private final Boolean enablePromptExpansion;
-  private final Boolean enableSafetyChecker;
   private final Long seed;
   private final String callbackUrl;
 
@@ -25,7 +24,6 @@ public final class TextToImageParams {
     this.background = builder.background;
     this.outputFormat = builder.outputFormat;
     this.enablePromptExpansion = builder.enablePromptExpansion;
-    this.enableSafetyChecker = builder.enableSafetyChecker;
     this.seed = builder.seed;
     this.callbackUrl = builder.callbackUrl;
   }
@@ -50,7 +48,6 @@ public final class TextToImageParams {
     raw.put("background", Qwen21ParamUtils.wireValue(background));
     raw.put("output_format", Qwen21ParamUtils.wireValue(outputFormat));
     raw.put("enable_prompt_expansion", Qwen21ParamUtils.wireValue(enablePromptExpansion));
-    raw.put("enable_safety_checker", Qwen21ParamUtils.wireValue(enableSafetyChecker));
     raw.put("seed", Qwen21ParamUtils.wireValue(seed));
     raw.put("callback_url", Qwen21ParamUtils.wireValue(callbackUrl));
     return Qwen21ParamUtils.compact(raw);
@@ -67,7 +64,6 @@ public final class TextToImageParams {
     private String background;
     private String outputFormat;
     private Boolean enablePromptExpansion;
-    private Boolean enableSafetyChecker;
     private Long seed;
     private String callbackUrl;
 
@@ -119,12 +115,6 @@ public final class TextToImageParams {
     /** Sets the prompt expansion toggle. */
     public Builder enablePromptExpansion(boolean value) {
       this.enablePromptExpansion = value;
-      return this;
-    }
-
-    /** Sets the content safety checker toggle. */
-    public Builder enableSafetyChecker(boolean value) {
-      this.enableSafetyChecker = value;
       return this;
     }
 
