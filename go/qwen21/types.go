@@ -14,7 +14,6 @@ type TextToImageParams struct {
 	Background            string `json:"background,omitempty" help:"optional; background type; a transparent background requires output_format png or webp; describe only the subject in the prompt; Default: opaque"`
 	OutputFormat          string `json:"output_format,omitempty" help:"optional; output image format; jpeg cannot be combined with a transparent background; Default: png"`
 	EnablePromptExpansion *bool  `json:"enable_prompt_expansion,omitempty" help:"optional; expand the prompt before generation; Default: true"`
-	EnableSafetyChecker   *bool  `json:"enable_safety_checker,omitempty" help:"optional; check generated content for safety; Default: false"`
 	Seed                  *int   `json:"seed,omitempty" help:"optional; integer seed for reproducible results; omit for a random seed"`
 	CallbackURL           string `json:"callback_url,omitempty" help:"optional; webhook URL for asynchronous task updates"`
 }

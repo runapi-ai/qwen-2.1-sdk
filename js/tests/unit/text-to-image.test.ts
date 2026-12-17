@@ -27,7 +27,6 @@ describe('TextToImage', () => {
         output_format: 'webp',
         seed: 42,
         enable_prompt_expansion: true,
-        enable_safety_checker: false,
       });
 
       expect(mockHttp.request).toHaveBeenCalledWith(
@@ -43,8 +42,7 @@ describe('TextToImage', () => {
             output_format: 'webp',
             seed: 42,
             enable_prompt_expansion: true,
-            enable_safety_checker: false,
-              },
+          },
         }
       );
       expect(result).toEqual(mockResponse);
