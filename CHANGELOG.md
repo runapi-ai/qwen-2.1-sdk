@@ -1,5 +1,12 @@
 # Changelog
 
+## [java/v0.2.1](https://github.com/runapi-ai/qwen-2.1-sdk/releases/tag/java%2Fv0.2.1) - 2027-01-01
+
+### Removed
+- Remove the retired enable_safety_checker option from request parameter types and comments.
+  Migration: Omit enable_safety_checker from requests; the API silently ignores it for existing callers.
+
+
 ## [java/v0.2.0](https://github.com/runapi-ai/qwen-2.1-sdk/releases/tag/java%2Fv0.2.0) - 2026-12-21
 
 ### Removed
